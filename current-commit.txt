@@ -1,0 +1,3 @@
+firt projek setup and add 2 projek docker 
+- add : menambhakan projek ./androids-web-scrcpy/ 
+- add : menambhakan prodjek ./androids-setup-magisk/
