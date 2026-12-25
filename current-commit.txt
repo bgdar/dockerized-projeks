@@ -1,3 +1,11 @@
-firt projek setup and add 2 projek docker 
-- add : menambhakan projek ./androids-web-scrcpy/ 
-- add : menambhakan prodjek ./androids-setup-magisk/
+commit #2 module script 
+- update : memisahkan setiap fungsi sript ke file berbeda 
+- update : help tidak perlu -- 
+- update : sekarang netwok di magisk app sudah di buat berbeda di setiap container , tapi dari host bisa di akses dengan mengarahkan ke 127.0.0.1
+
+
+
+
+
+
+

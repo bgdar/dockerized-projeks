@@ -2,9 +2,9 @@
 
 > My Experient with Docker
 
-
 ### Preview
-![Dockerized](priview.png) 
+
+![Dockerized](priview.png)
 
 ### Configure
 
@@ -21,3 +21,5 @@ chmod +x setup.bash
 ./setup.bash help
 
 ```
+
+### Info
